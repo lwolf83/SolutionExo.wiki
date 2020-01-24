@@ -1,5 +1,5 @@
 # HTTP
-Hyper Text Transfert Protocol est un protocole de communication de transfert de données HTML.
+Hyper Text Transfert Protocol est un protocole de communication de transfert de données.
 Une page HTML peut être manipulée par plusieurs méthodes. Les deux principales sont :
 * GET
 La méthode GET permet de récupérer des données. Cet fonction est idempotente.
